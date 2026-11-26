@@ -1,0 +1,10 @@
+header {
+    background-color: rgb(193, 140, 214);
+}
+
+body {
+    background-color: rgb(214, 196, 218);
+    text-align: center;
+    text-size-adjust: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}
